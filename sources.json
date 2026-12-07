@@ -1,0 +1,143 @@
+[
+  {
+    "slug": "runestone",
+    "name": "Runestone",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/runestone.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/runestone.avif"
+  },
+  {
+    "slug": "nodemonkes",
+    "name": "NodeMonkes",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/nodemonkes.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/nodemonkes.png"
+  },
+  {
+    "slug": "bitcoin-puppets",
+    "name": "Bitcoin Puppets",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/bitcoin-puppets.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/bitcoin-puppets.avif"
+  },
+  {
+    "slug": "omb",
+    "name": "Ordinal Maxi Biz (OMB)",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/omb.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/omb.avif"
+  },
+  {
+    "slug": "bitcoin-frogs",
+    "name": "Bitcoin Frogs",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/bitcoin-frogs.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/bitcoin-frogs.webp"
+  },
+  {
+    "slug": "quantum-cats",
+    "name": "Quantum Cats",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/quantum-cats.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/quantum-cats.png"
+  },
+  {
+    "slug": "rsic",
+    "name": "RSIC Metaprotocol",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/rsic.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/rsic.png"
+  },
+  {
+    "slug": "bitcoin-punks",
+    "name": "Bitcoin Punks",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/bitcoin-punks.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/bitcoin-punks.png"
+  },
+  {
+    "slug": "dogepunks",
+    "name": "DogePunks",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/dogepunks.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/dogepunks.png"
+  },
+  {
+    "slug": "pizza-ninjas",
+    "name": "Pizza Ninjas",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/pizza-ninjas.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/pizza-ninjas.png"
+  },
+  {
+    "slug": "dmt-natcats",
+    "name": "Natcats",
+    "kind": "dmt",
+    "ticker": "dmt-natcats",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/dmt-natcats.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/dmt-natcats.png"
+  },
+  {
+    "slug": "bitcoin-bear-cubs",
+    "name": "Bitcoin Bear Cubs",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/bitcoin-bear-cubs.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/bitcoin-bear-cubs.png"
+  },
+  {
+    "slug": "blob",
+    "name": "Blob",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/blob.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/blob.jpg"
+  },
+  {
+    "slug": "ink",
+    "name": "INK",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/ink.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/ink.avif"
+  },
+  {
+    "slug": "ordirocks",
+    "name": "OrdiRocks",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/ordirocks.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/ordirocks.png"
+  },
+  {
+    "slug": "bitcoin-wizards",
+    "name": "Bitcoin Wizards",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/bitcoin-wizards.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/bitcoin-wizards.webp"
+  },
+  {
+    "slug": "goosinals",
+    "name": "Goosinals",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/goosinals.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/goosinals.png"
+  },
+  {
+    "slug": "taproot-wizards",
+    "name": "Taproot Wizards",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/taproot-wizards.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/taproot-wizards.jpg"
+  },
+  {
+    "slug": "opium",
+    "name": "O.P.I.U.M.",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/opium.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/opium.png"
+  },
+  {
+    "slug": "degods",
+    "name": "DeGods",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/degods.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/degods.webp"
+  }
+]

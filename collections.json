@@ -1,0 +1,22 @@
+[
+  { "slug": "runestone", "satflow": "runestone", "name": "Runestone", "kind": "ordinals" },
+  { "slug": "nodemonkes", "satflow": "nodemonkes", "name": "NodeMonkes", "kind": "ordinals" },
+  { "slug": "bitcoin-puppets", "satflow": "bitcoin-puppets", "name": "Bitcoin Puppets", "kind": "ordinals" },
+  { "slug": "omb", "satflow": "omb", "name": "Ordinal Maxi Biz (OMB)", "kind": "ordinals" },
+  { "slug": "bitcoin-frogs", "satflow": "bitcoin-frogs", "name": "Bitcoin Frogs", "kind": "ordinals" },
+  { "slug": "quantum-cats", "satflow": "quantum_cats", "name": "Quantum Cats", "kind": "ordinals" },
+  { "slug": "rsic", "satflow": "rsic", "name": "RSIC Metaprotocol", "kind": "ordinals" },
+  { "slug": "bitcoin-punks", "satflow": "bitcoin-punks", "name": "Bitcoin Punks", "kind": "ordinals" },
+  { "slug": "dogepunks", "satflow": "dogepunks", "name": "DogePunks", "kind": "ordinals" },
+  { "slug": "pizza-ninjas", "satflow": "pizza-ninjas", "name": "Pizza Ninjas", "kind": "ordinals" },
+  { "slug": "dmt-natcats", "satflow": "dmtnatcats", "name": "Natcats", "kind": "dmt", "ticker": "dmt-natcats" },
+  { "slug": "bitcoin-bear-cubs", "satflow": "bbc", "name": "Bitcoin Bear Cubs", "kind": "ordinals" },
+  { "slug": "blob", "satflow": "blobarmy", "name": "Blob", "kind": "ordinals" },
+  { "slug": "ink", "satflow": "ink", "name": "INK", "kind": "ordinals" },
+  { "slug": "ordirocks", "satflow": "ordirocks", "name": "OrdiRocks", "kind": "ordinals" },
+  { "slug": "bitcoin-wizards", "satflow": "bitcoin-wizards", "name": "Bitcoin Wizards", "kind": "ordinals" },
+  { "slug": "goosinals", "satflow": "goosinals", "name": "Goosinals", "kind": "ordinals" },
+  { "slug": "taproot-wizards", "satflow": "taproot-wizards", "name": "Taproot Wizards", "kind": "ordinals" },
+  { "slug": "opium", "satflow": "opium", "name": "O.P.I.U.M.", "kind": "ordinals" },
+  { "slug": "degods", "satflow": "degods", "name": "DeGods", "kind": "ordinals" }
+]
