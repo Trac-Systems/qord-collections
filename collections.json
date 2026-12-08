@@ -18,5 +18,7 @@
   { "slug": "goosinals", "satflow": "goosinals", "name": "Goosinals", "kind": "ordinals" },
   { "slug": "taproot-wizards", "satflow": "taproot-wizards", "name": "Taproot Wizards", "kind": "ordinals" },
   { "slug": "opium", "satflow": "opium", "name": "O.P.I.U.M.", "kind": "ordinals" },
-  { "slug": "degods", "satflow": "degods", "name": "DeGods", "kind": "ordinals" }
+  { "slug": "degods", "satflow": "degods", "name": "DeGods", "kind": "ordinals" },
+  { "slug": "ocm-genesis", "satflow": "ocm-genesis", "name": "OnChainMonkey (OCM) Genesis", "kind": "ordinals" },
+  { "slug": "wizards-of-ord", "satflow": "wizards", "name": "The Wizards of Ord", "kind": "ordinals" }
 ]

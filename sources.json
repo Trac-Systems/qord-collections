@@ -139,5 +139,19 @@
     "kind": "ordinals",
     "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/degods.json",
     "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/degods.webp"
+  },
+  {
+    "slug": "ocm-genesis",
+    "name": "OnChainMonkey (OCM) Genesis",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/ocm-genesis.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/ocm-genesis.png"
+  },
+  {
+    "slug": "wizards-of-ord",
+    "name": "The Wizards of Ord",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/wizards-of-ord.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/wizards-of-ord.webp"
   }
 ]

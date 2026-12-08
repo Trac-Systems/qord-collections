@@ -9,10 +9,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const raw = process.argv[2];
 const BASE = 'https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/';
 const only = process.env.ONLY?.split(',');
-const list = JSON.parse(readFileSync(join(root, 'collections.json'), 'utf8')).filter(c => !only || only.includes(c.slug));
+const all = JSON.parse(readFileSync(join(root, 'collections.json'), 'utf8'));
 
-const sources = [];
-for (const c of list) {
+// ONLY converts some collections again; sources.json always lists every collection in collections.json.
+for (const c of all.filter(c => !only || only.includes(c.slug))) {
   const crawl = JSON.parse(readFileSync(join(raw, c.satflow + '.json'), 'utf8'));
   const seen = new Set();
   const rows = [];
@@ -23,9 +23,13 @@ for (const c of list) {
     rows.push({ id: t.id, meta: { name: t.name ?? undefined, attributes } });
   }
   writeFileSync(join(root, 'collections', c.slug + '.json'), JSON.stringify(rows));
-  const icon = ['png', 'jpg', 'webp', 'avif', 'gif'].map(ext => `icons/${c.slug}.${ext}`).find(p => existsSync(join(root, p)));
-  sources.push({ slug: c.slug, name: c.name, kind: c.kind, ...(c.ticker ? { ticker: c.ticker } : {}),
-    items: BASE + 'collections/' + c.slug + '.json', ...(icon ? { icon: BASE + icon } : {}) });
   console.log(c.slug, rows.length, 'items of', crawl.collection.total_items);
 }
+
+const sources = all.map(c => {
+  if (!existsSync(join(root, 'collections', c.slug + '.json'))) throw new Error(`collections/${c.slug}.json is missing`);
+  const icon = ['png', 'jpg', 'webp', 'avif', 'gif'].map(ext => `icons/${c.slug}.${ext}`).find(p => existsSync(join(root, p)));
+  return { slug: c.slug, name: c.name, kind: c.kind, ...(c.ticker ? { ticker: c.ticker } : {}),
+    items: BASE + 'collections/' + c.slug + '.json', ...(icon ? { icon: BASE + icon } : {}) };
+});
 writeFileSync(join(root, 'sources.json'), JSON.stringify(sources, null, 2) + '\n');

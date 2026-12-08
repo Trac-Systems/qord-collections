@@ -16,8 +16,13 @@ DMT collections (`kind: "dmt"`) apply only to verified mints of their ticker.
 ## Where the data comes from
 
 Items, names and traits come from Satflow's public collection data, the market where these collections trade.
-`collections.json` lists the collections (the 20 most traded listed collections on Satflow by all-time volume;
-inscription-number ranges and Bitmap are built into Qord as rules).
+`collections.json` lists the collections: the 20 most traded listed collections on Satflow by all-time volume, plus
+every collection of Satflow's top-10 table (OnChainMonkey Genesis, The Wizards of Ord).
+
+Collections defined by a rule need no file here and never could have one: **Bitmap** grows by one item per block and
+counts only the first valid `<block>.bitmap` inscription of each block. Qord checks the format itself and asks the TAP
+indexer's bitmap index (`/getBitmapByInscription/<id>` on the TAP reader, the index DMT builds on) whether this
+inscription is that first one. **<10k / <100k** are inscription numbers 0–99,999 (not cursed ones).
 
 Satflow shows no rarity rank for ordinals, only how many items have each trait value. Qord ranks items by
 statistical rarity from exactly those counts: the sum of items / items with that value over an item's traits, rank 1
