@@ -1,7 +1,8 @@
 // Builds the owner-signed qord market config (qord/v1/ctl) with sources.json as collectionSources and, with
 // --send, publishes it from the root identity (same steps as `gator root publish`). Prints the message and the
 // peer count only, never key material.
-// Usage: node scripts/publish-config.mjs --qord <qordDir> --gator <gatorDir> --seq N [--send --seed-file FILE] [--wait S]
+// Usage: node scripts/publish-config.mjs --qord <qordDir> --gator <gatorDir> --seq N [--fee-bps B] [--send --seed-file FILE] [--wait S]
+// --fee-bps: the market fee in basis points (0 = no fee; default: the release's default).
 import { readFileSync, mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname, resolve } from 'node:path';
@@ -11,7 +12,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const { values } = parseArgs({ options: { qord: { type: 'string' }, gator: { type: 'string' }, seq: { type: 'string' },
-  send: { type: 'boolean' }, 'seed-file': { type: 'string' }, wait: { type: 'string' }, linger: { type: 'string' } } });
+  send: { type: 'boolean' }, 'seed-file': { type: 'string' }, wait: { type: 'string' }, linger: { type: 'string' }, 'fee-bps': { type: 'string' } } });
 const load = (dir, path) => import(pathToFileURL(resolve(dir, path)));
 const { DEFAULT_CONFIG, validConfig } = await load(values.qord, 'src/market.js');
 const { validSource } = await load(values.qord, 'src/collections/external.js');
@@ -22,7 +23,8 @@ const bad = sources.filter(s => !validSource(s)).map(s => s.slug);
 if (bad.length) throw new Error('qord refuses sources: ' + bad.join(', '));
 const seq = Number(values.seq);
 const { relays, ...base } = DEFAULT_CONFIG;   // no relays: apps keep their release relay list
-const message = { ...base, seq, collectionSources: sources, ts: Date.now() };
+const feeBps = values['fee-bps'] === undefined ? base.feeBps : Number(values['fee-bps']);
+const message = { ...base, feeBps, seq, collectionSources: sources, ts: Date.now() };
 if (!validConfig(message)) throw new Error('qord refuses this config');
 const size = Buffer.byteLength(JSON.stringify(message));
 console.log(JSON.stringify({ seq, sources: sources.length, bytes: size, feeBps: message.feeBps, feeAddress: message.feeAddress, feeXpub: message.feeXpub }));
