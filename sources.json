@@ -153,5 +153,12 @@
     "kind": "ordinals",
     "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/wizards-of-ord.json",
     "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/wizards-of-ord.webp"
+  },
+  {
+    "slug": "bitcoin-apes",
+    "name": "Bitcoin Apes",
+    "kind": "ordinals",
+    "items": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/collections/bitcoin-apes.json",
+    "icon": "https://raw.githubusercontent.com/Trac-Systems/qord-collections/main/icons/bitcoin-apes.png"
   }
 ]

@@ -20,5 +20,6 @@
   { "slug": "opium", "satflow": "opium", "name": "O.P.I.U.M.", "kind": "ordinals" },
   { "slug": "degods", "satflow": "degods", "name": "DeGods", "kind": "ordinals" },
   { "slug": "ocm-genesis", "satflow": "ocm-genesis", "name": "OnChainMonkey (OCM) Genesis", "kind": "ordinals" },
-  { "slug": "wizards-of-ord", "satflow": "wizards", "name": "The Wizards of Ord", "kind": "ordinals" }
+  { "slug": "wizards-of-ord", "satflow": "wizards", "name": "The Wizards of Ord", "kind": "ordinals" },
+  { "slug": "bitcoin-apes", "from": "bitcoinapes.com provenance, scripts/bitcoin-apes.py", "name": "Bitcoin Apes", "kind": "ordinals" }
 ]

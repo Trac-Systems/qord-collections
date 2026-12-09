@@ -19,6 +19,12 @@ Items, names and traits come from Satflow's public collection data, the market w
 `collections.json` lists the collections: the 20 most traded listed collections on Satflow by all-time volume, plus
 every collection of Satflow's top-10 table (OnChainMonkey Genesis, The Wizards of Ord).
 
+**Bitcoin Apes** come from the collection's own provenance (`bitcoinapes.com/data/provenance.json` and
+`/data/traits.json`, used with their permission), converted by `scripts/bitcoin-apes.py`: one item per ape, its FIRST
+byte-perfect inscription (the site counts an ape at its first match; later ones are reinscriptions and are left out),
+named `Bitcoin Ape #<token id>`. The trait string is split by the BAYC category order (values contain spaces), and
+every one of the 10,000 apes must split exactly one way. Icon: the site's mascot.
+
 Collections defined by a rule need no file here and never could have one: **Bitmap** grows by one item per block and
 counts only the first valid `<block>.bitmap` inscription of each block. Qord checks the format itself and asks the TAP
 indexer's bitmap index (`/getBitmapByInscription/<id>` on the TAP reader, the index DMT builds on) whether this

@@ -12,7 +12,8 @@ const only = process.env.ONLY?.split(',');
 const all = JSON.parse(readFileSync(join(root, 'collections.json'), 'utf8'));
 
 // ONLY converts some collections again; sources.json always lists every collection in collections.json.
-for (const c of all.filter(c => !only || only.includes(c.slug))) {
+// Collections without a `satflow` slug come from their own source (see `from` in collections.json).
+for (const c of all.filter(c => c.satflow && (!only || only.includes(c.slug)))) {
   const crawl = JSON.parse(readFileSync(join(raw, c.satflow + '.json'), 'utf8'));
   const seen = new Set();
   const rows = [];
